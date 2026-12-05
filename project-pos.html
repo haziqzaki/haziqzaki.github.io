@@ -136,9 +136,48 @@ Choose option: 1</div>
     </section>
 
     <section class="section">
-      <div class="media-placeholder">
-        <strong>Screenshots / Demo Recording Slot</strong>
-        <span style="margin-top: 0.35rem;">Drop application screenshots or a short video walkthrough into <code>assets/</code> when ready.</span>
+      <div style="margin-bottom: 1.5rem;">
+        <div class="section-label">Generated Outputs</div>
+        <h2 class="section-heading">Sample Receipt & CSV Report</h2>
+      </div>
+
+      <div class="projects-grid-2">
+        <div class="terminal-frame" aria-label="Sample generated receipt">
+          <div class="terminal-bar">
+            <span>Receipts/receipt_40_050126.txt</span>
+            <span>TXT Output</span>
+          </div>
+          <div class="terminal-body">========================================
+               RECEIPT
+========================================
+Order ID : 40
+Date     : 05/01/2026  03:47:08
+Customer : Guest
+========================================
+Item                          Qty   Price
+----------------------------------------
+Cheeseburger                  5     RM 47.50
+========================================
+Total        : RM 47.50
+Points Used  : 0 (-RM 0.00)
+Points Earned: 48
+Final Amount : RM 47.50
+========================================
+   THANK YOU! PLEASE COME AGAIN
+========================================</div>
+        </div>
+
+        <div class="terminal-frame" aria-label="Sample CSV menu report">
+          <div class="terminal-bar">
+            <span>Menu_Reports/MenuReport_14_1_2026.csv</span>
+            <span>CSV Export</span>
+          </div>
+          <div class="terminal-body">Menu Item,Category,Times Ordered,Total Revenue (RM),Status
+Cheeseburger,Food,24,228.00,High Demand
+Nasi Lemak,Food,18,144.00,Normal
+Iced Lemon Tea,Drink,15,67.50,Normal
+Coffee,Drink,1,2.00,Low Demand</div>
+        </div>
       </div>
     </section>
 
