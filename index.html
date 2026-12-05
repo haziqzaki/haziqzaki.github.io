@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Haziq — Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a href="index.html" class="site-logo">
+        Haziq Zaki <span>Software Developer</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Primary">
+          <ul class="nav-list" id="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme"></button>
+          <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="page-header">
+      <div class="wide-grid">
+        <div class="span-8">
+          <span class="eyebrow">Software Development · Malaysia</span>
+          <h1 class="page-title">Muhammad Haziq<br>bin Mohamad Zaki</h1>
+          <p class="lead" style="margin-top: 1.25rem; max-width: 680px;">
+            I build practical, reliable software—ranging from C++ and relational database systems to Python automation and desktop applications—with clean, straightforward interfaces.
+          </p>
+          <div class="btn-row">
+            <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+            <a href="about.html" class="btn">About Me</a>
+            <a href="contact.html" class="btn">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="span-4 aside-note">
+          <dl>
+            <dt>Focus Areas</dt>
+            <dd>Backend Systems, Databases, Desktop & Web Tools</dd>
+            <dt>Core Stack</dt>
+            <dd>TypeScript, Next.js, C++, Python, SQL</dd>
+            <dt>Availability</dt>
+            <dd data-site="availability">Freelance</dd>
+            <dt>Code</dt>
+            <dd><a href="https://github.com/haziqzaki" target="_blank" rel="noopener noreferrer" class="text-link" data-site="github">github.com/haziqzaki ↗</a></dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="filter-bar">
+        <div>
+          <div class="section-label">Selected Work</div>
+          <h2 class="section-heading">Recent Builds</h2>
+        </div>
+        <a href="projects.html" class="text-link">View all projects →</a>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div>
+            <div class="project-meta"><span class="status-live">Currently Working</span> · Full-Stack</div>
+            <h3 class="project-heading"><a href="https://github.com/dnishsyzwn/ArsWorkshop" target="_blank" rel="noopener noreferrer">ArsWorkshop — Career Readiness Platform</a></h3>
+            <p class="project-summary">
+              Next.js and Supabase web application for structured onboarding, weighted skill-gap readiness scoring, and market-backed technology guidance.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Next.js</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Supabase</li>
+            </ul>
+          </div>
+          <div class="project-foot">
+            <span class="project-meta" style="margin: 0;">Active Build</span>
+            <a href="https://github.com/dnishsyzwn/ArsWorkshop" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-meta">Systems & Database</div>
+            <h3 class="project-heading"><a href="project-pos.html">Restaurant POS & Management System</a></h3>
+            <p class="project-summary">
+              Point-of-sale application backed by MySQL with manager/staff access control, order billing, text receipts, and CSV sales reports.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">C++</li>
+              <li class="tag">MySQL</li>
+              <li class="tag">File I/O</li>
+            </ul>
+          </div>
+          <div class="project-foot">
+            <span class="project-meta" style="margin: 0;">Desktop CLI</span>
+            <a href="project-pos.html" class="text-link">Read Case Notes →</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-meta">AI & Data Evaluation</div>
+            <h3 class="project-heading"><a href="https://github.com/haziqzaki/masakgramprompt_group9" target="_blank" rel="noopener noreferrer">MasakGram Nutritional LLM Service</a></h3>
+            <p class="project-summary">
+              Automated Python evaluation pipeline testing recipe nutrition outputs for calorie accuracy, JSON validity, and hallucination prevention.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">LLM Testing</li>
+              <li class="tag">JSON</li>
+            </ul>
+          </div>
+          <div class="project-foot">
+            <span class="project-meta" style="margin: 0;">Open Source</span>
+            <a href="https://github.com/haziqzaki/masakgramprompt_group9" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wide-grid">
+        <div class="span-4">
+          <div class="section-label">Capabilities</div>
+          <h2 class="section-heading">What I Work With</h2>
+        </div>
+        <div class="span-8">
+          <div class="skill-columns">
+            <div class="skill-col">
+              <div class="skill-cat">Languages</div>
+              <ul class="skill-items">
+                <li>TypeScript & JS</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>SQL</li>
+                <li>HTML & CSS</li>
+              </ul>
+            </div>
+            <div class="skill-col">
+              <div class="skill-cat">Data & Backend</div>
+              <ul class="skill-items">
+                <li>Supabase (Postgres)</li>
+                <li>MySQL</li>
+                <li>Schema Design</li>
+                <li>REST APIs</li>
+              </ul>
+            </div>
+            <div class="skill-col">
+              <div class="skill-cat">Frameworks</div>
+              <ul class="skill-items">
+                <li>Next.js & React</li>
+                <li>Tailwind CSS</li>
+                <li>Node.js & Electron</li>
+                <li>MySQL Connector</li>
+              </ul>
+            </div>
+            <div class="skill-col">
+              <div class="skill-cat">Tools & Testing</div>
+              <ul class="skill-items">
+                <li>Git & GitHub</li>
+                <li>Playwright & Vitest</li>
+                <li>VS Code / Visual Studio</li>
+                <li>Figma</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-pager" aria-label="Page navigation">
+      <div></div>
+      <a href="about.html" class="pager-link" style="text-align: right;">
+        <span>Next Page</span>
+        <strong>About & Personal Qualities →</strong>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Muhammad Haziq</div>
+          <p class="footer-bio">
+            Software developer building clean, reliable applications across C++, Python, relational databases, and modern web technologies.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-list">
+            <li>
+              <a href="mailto:muhammadhaziq0327@email.com">muhammadhaziq0327@email.com</a>
+              <button type="button" class="copy-inline" data-copy="muhammadhaziq0327@email.com">Copy</button>
+            </li>
+            <li>Phone: 0108405928</li>
+            <li>Selangor, Malaysia</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Profiles</div>
+          <ul class="footer-list">
+            <li><a href="https://github.com/haziqzaki" target="_blank" rel="noopener noreferrer">GitHub (github.com/haziqzaki) ↗</a></li>
+            <li><a href="contact.html">Send Direct Message →</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Sitemap</div>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

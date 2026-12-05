@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant POS System — Muhammad Haziq</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a href="index.html" class="site-logo">
+        Haziq Zaki <span>Software Developer</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Primary">
+          <ul class="nav-list" id="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme"></button>
+          <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> / <a href="projects.html">Projects</a> / Restaurant POS
+    </div>
+
+    <section class="page-header">
+      <div class="wide-grid">
+        <div class="span-8">
+          <span class="eyebrow">Case Study · C++ & MySQL</span>
+          <h1 class="page-title">Restaurant POS & Management System</h1>
+          <p class="lead" style="margin-top: 1rem;">
+            A modular C++ point-of-sale application backed by a relational MySQL database for handling daily restaurant orders, staff accounts, and automated sales reports.
+          </p>
+        </div>
+
+        <aside class="span-4 aside-note">
+          <dl>
+            <dt>Stack</dt>
+            <dd>C++17, MySQL Server, MySQL Connector/C++</dd>
+            <dt>Environment</dt>
+            <dd>Visual Studio (MSVC x64)</dd>
+            <dt>Outputs</dt>
+            <dd>Formatted .txt receipts & .csv sales reports</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wide-grid">
+        <div class="span-5 prose">
+          <div class="section-label">Overview</div>
+          <h2 class="section-heading" style="margin-bottom: 1rem;">Structured Workflow</h2>
+          <p>
+            This system replaces manual order sheets with a role-aware terminal workflow. Cashiers and floor staff can register customers, build itemized orders, and generate instant text receipts.
+          </p>
+          <p>
+            Managers sign into a separate dashboard with permissions to maintain menu pricing, manage staff credentials, and export daily or summary sales data directly to CSV spreadsheets.
+          </p>
+        </div>
+
+        <div class="span-7">
+          <div class="terminal-frame" aria-label="Sample console output">
+            <div class="terminal-bar">
+              <span>Project.exe — Main Menu</span>
+              <span>C++ / MySQL</span>
+            </div>
+            <div class="terminal-body">========================================
+     RESTAURANT POS - MAIN MENU         
+========================================
+Logged in as: Muhammad Haziq
+Role: Manager
+========================================
+1. Manager Dashboard
+2. Staff Management
+3. Change Password
+4. Logout
+
+Choose option: 1</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div style="margin-bottom: 1.75rem;">
+        <div class="section-label">Architecture</div>
+        <h2 class="section-heading">Core Modules</h2>
+      </div>
+
+      <div class="cards-4">
+        <div class="info-box">
+          <span class="num">login.h</span>
+          <h3>Role Auth & Hashing</h3>
+          <p>Asterisk-masked password input using <code>_getch()</code> paired with DJB2 hashing and role routing.</p>
+        </div>
+
+        <div class="info-box">
+          <span class="num">order_page.h</span>
+          <h3>Order & Receipt Engine</h3>
+          <p>Item selection, live total calculation, SQL transaction commits, and timestamped <code>.txt</code> receipt files.</p>
+        </div>
+
+        <div class="info-box">
+          <span class="num">report_page.h</span>
+          <h3>CSV Analytics</h3>
+          <p>Aggregates sales, menu performance, and summary totals exported cleanly to <code>.csv</code> reports.</p>
+        </div>
+
+        <div class="info-box">
+          <span class="num">ui.h</span>
+          <h3>Safe Input Handling</h3>
+          <p>Guarded integer parsing (<code>getIntInput</code>) that flushes invalid buffer input without crashing menus.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="media-placeholder">
+        <strong>Screenshots / Demo Recording Slot</strong>
+        <span style="margin-top: 0.35rem;">Drop application screenshots or a short video walkthrough into <code>assets/</code> when ready.</span>
+      </div>
+    </section>
+
+    <nav class="page-pager" aria-label="Page navigation">
+      <a href="projects.html" class="pager-link">
+        <span>Previous</span>
+        <strong>← All Projects</strong>
+      </a>
+      <a href="contact.html" class="pager-link" style="text-align: right;">
+        <span>Next Page</span>
+        <strong>Contact →</strong>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Muhammad Haziq</div>
+          <p class="footer-bio">
+            Software developer building clean, reliable applications across C++, Python, relational databases, and modern web technologies.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-list">
+            <li>
+              <a href="mailto:muhammadhaziq0327@email.com">muhammadhaziq0327@email.com</a>
+              <button type="button" class="copy-inline" data-copy="muhammadhaziq0327@email.com">Copy</button>
+            </li>
+            <li>Phone: 0108405928</li>
+            <li>Selangor, Malaysia</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Profiles</div>
+          <ul class="footer-list">
+            <li><a href="https://github.com/haziqzaki" target="_blank" rel="noopener noreferrer">GitHub (github.com/haziqzaki) ↗</a></li>
+            <li><a href="contact.html">Send Direct Message →</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Sitemap</div>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

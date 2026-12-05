@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Muhammad Haziq</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a href="index.html" class="site-logo">
+        Haziq Zaki <span>Software Developer</span>
+      </a>
+
+      <div class="nav-wrap">
+        <nav aria-label="Primary">
+          <ul class="nav-list" id="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-controls">
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme"></button>
+          <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> / Projects
+    </div>
+
+    <section class="page-header">
+      <div class="wide-grid">
+        <div class="span-7">
+          <h1 class="page-title">Selected Projects</h1>
+        </div>
+        <div class="span-5">
+          <p class="lead">
+            Software applications, evaluation pipelines, database architectures, and freelance or personal builds.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="filter-bar">
+        <div class="filter-group" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-chip active" data-filter="all">All Work</button>
+          <button type="button" class="filter-chip" data-filter="cpp">C++ & Database</button>
+          <button type="button" class="filter-chip" data-filter="python">Python & AI</button>
+          <button type="button" class="filter-chip" data-filter="desktop">Web & Desktop</button>
+        </div>
+        <span id="filter-count" class="filter-count">Showing 4 projects</span>
+      </div>
+
+      <div class="projects-grid-2">
+        <article class="project-card" data-cat="desktop">
+          <div>
+            <div class="project-meta"><span class="status-live">Currently Working</span> · Full-Stack Web</div>
+            <h2 class="project-heading"><a href="https://github.com/dnishsyzwn/ArsWorkshop" target="_blank" rel="noopener noreferrer">ArsWorkshop — Career Readiness Platform</a></h2>
+            <p class="project-summary">
+              Full-stack web application for developer onboarding, career path selection, weighted foundational skill-gap scoring, and job-market-backed technology guidance with row-level security and end-to-end browser tests.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Next.js</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Supabase</li>
+              <li class="tag">Tailwind CSS</li>
+              <li class="tag">Playwright & Vitest</li>
+            </ul>
+          </div>
+          <div class="project-foot">
+            <span class="project-meta" style="margin: 0;">Active Development</span>
+            <a href="https://github.com/dnishsyzwn/ArsWorkshop" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="cpp">
+          <div>
+            <div class="project-meta">2025 · Systems & Database</div>
+            <h2 class="project-heading"><a href="project-pos.html">Restaurant POS & Management System</a></h2>
+            <p class="project-summary">
+              Full restaurant ordering and management software written in C++ with MySQL storage. Includes role-based access control for managers and staff, hashed passwords, formatted text receipts, and CSV sales exports.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">C++</li>
+              <li class="tag">MySQL Connector</li>
+              <li class="tag">CSV & TXT File I/O</li>
+            </ul>
+          </div>
+          <div class="project-foot">
+            <span class="project-meta" style="margin: 0;">Desktop CLI Application</span>
+            <a href="project-pos.html" class="btn">Project Notes →</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="python">
+          <div>
+            <div class="project-meta">AI & Data Engineering</div>
+            <h2 class="project-heading"><a href="https://github.com/haziqzaki/masakgramprompt_group9" target="_blank" rel="noopener noreferrer">MasakGram Nutritional LLM Service</a></h2>
+            <p class="project-summary">
+              Multi-layer prompt evaluation pipeline testing LLM accuracy on recipe nutrition outputs across text similarity, calorie/macro quantities, JSON schema validity, and hallucination checks.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">Prompt Evaluation</li>
+              <li class="tag">JSON Validation</li>
+            </ul>
+          </div>
+          <div class="project-foot">
+            <span class="project-meta" style="margin: 0;">Open Source</span>
+            <a href="https://github.com/haziqzaki/masakgramprompt_group9" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-cat="desktop">
+          <div>
+            <div class="project-meta">Desktop Application</div>
+            <h2 class="project-heading"><a href="https://github.com/haziqzaki/finalproject" target="_blank" rel="noopener noreferrer">GoHike Trail & Weather App</a></h2>
+            <p class="project-summary">
+              Cross-platform Electron desktop application built with JavaScript and Photon UI for checking real-time meteorological forecasts for outdoor trails.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Electron</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Weather API</li>
+            </ul>
+          </div>
+          <div class="project-foot">
+            <span class="project-meta" style="margin: 0;">Cross-Platform</span>
+            <a href="https://github.com/haziqzaki/finalproject" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <nav class="page-pager" aria-label="Page navigation">
+      <a href="education.html" class="pager-link">
+        <span>Previous</span>
+        <strong>← Study Milestones</strong>
+      </a>
+      <a href="project-pos.html" class="pager-link" style="text-align: right;">
+        <span>Next Page</span>
+        <strong>POS Project Notes →</strong>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Muhammad Haziq</div>
+          <p class="footer-bio">
+            Software developer building clean, reliable applications across C++, Python, relational databases, and modern web technologies.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-list">
+            <li>
+              <a href="mailto:muhammadhaziq0327@email.com">muhammadhaziq0327@email.com</a>
+              <button type="button" class="copy-inline" data-copy="muhammadhaziq0327@email.com">Copy</button>
+            </li>
+            <li>Phone: 0108405928</li>
+            <li>Selangor, Malaysia</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Profiles</div>
+          <ul class="footer-list">
+            <li><a href="https://github.com/haziqzaki" target="_blank" rel="noopener noreferrer">GitHub (github.com/haziqzaki) ↗</a></li>
+            <li><a href="contact.html">Send Direct Message →</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Sitemap</div>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
